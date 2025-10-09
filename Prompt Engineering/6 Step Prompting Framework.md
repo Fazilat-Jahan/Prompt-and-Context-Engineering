@@ -181,13 +181,13 @@ The better you answer, the smarter its next reply will be.
 
 ## Final Recap (Super Easy Table)
 
-| Step | Name | Simple Meaning | Example |
-|------|------|----------------|----------|
-| 1 | Command | Tell AI exactly what to do | “Create a website plan” |
-| 2 | Context | Give background info | “For a small business in Karachi” |
-| 3 | Logic | Tell AI how to organize the answer | “In 5 steps or in a table” |
-| 4 | Roleplay | Give AI an expert role | “You are a senior designer” |
-| 5 | Formatting | Tell AI how it should look | “Use bullet points and headings” |
-| 6 | Questions | Let AI ask you more info | “Ask me 10 questions before the final answer” |
+| Step | Name | Meaning | Example |
+|------|------|----------|----------|
+| 1 | **Command** | Tell AI exactly what to do | “Create a website plan” |
+| 2 | **Context** | Give background info | “For a small business in Karachi” |
+| 3 | **Logic** | Define how AI should *think and reason* | “Think step-by-step: define, explain, plan” |
+| 4 | **Roleplay** | Give AI an expert role | “You are a senior designer” |
+| 5 | **Formatting** | Tell how output should *look* | “Use bullet points and headings” |
+| 6 | **Questions** | Let AI ask more info | “Ask me 10 questions before the final answer” |
 
 ---
