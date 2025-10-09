@@ -111,14 +111,14 @@ Present it as a 7-day table with columns: Day | Focus | Task | Real-World Practi
 ---
 
 ### Summary of the 5 Steps 
-| Step | Name | Purpose | Example |
+| Step | Name | Meaning | Example |
 |------|------|----------|----------|
-| 1 | **Roleplay** | Give AI an expert role | “You are a LinkedIn strategist...” |
-| 2 | **Command** | Tell it what to do | “Create a 30-day content plan...” |
-| 3 | **Context** | Give background details | “For a modest fashion brand...” |
-| 4 | **Logic** | Define how AI should think | “Divide posts by categories and add CTAs...” |
-| 5 | **Formatting** | Define how output should look | “Show it as a 4-week table with summary...” |
+| 1 | Roleplay | Make AI act like an expert | “You are a business consultant…” |
+| 2 | Command | Tell AI exactly what to do | “Create a 30-day content plan…” |
+| 3 | Context | Give background info | “For a personal brand coach…” |
+| 4 | Logic | Explain how AI should think and organize | “Divide content by type and week…” |
+| 5 | Formatting | Control how the output looks | “Use tables, headings, and short lines.” |
 
 ---
 
-_Use this guide daily for freelancing, learning, and business — and you’ll never write a weak prompt again!_
+_Use this guide daily for freelancing, learning, and business and you’ll never write a weak prompt again!_
